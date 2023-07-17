@@ -31,7 +31,7 @@ CO2
 
 * **Example**
 ~~~python
-from pop.Cds import Cds
+from pop.CO2 import CO2
 
 ~~~
 
