@@ -1,0 +1,37 @@
+Dust  
+
+------------------
+## Class Dust
+
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`Dust(dev='can0',bitrate=500000)` : Dust object.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`dev` :   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`bitrate` :   
+<br/>
+
+* **Methods**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Dust value. pm_1p0, pm_2p5, pm_10  
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` :   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`repeat` :   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`param` :   
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;`stop()` :   
+<br/>
+
+* **Example**
+~~~python
+from pop.Dust import Dust
+
+~~~
+
