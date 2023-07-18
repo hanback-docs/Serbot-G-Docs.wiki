@@ -26,7 +26,7 @@ CO2
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`param` :   
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`stop()` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`stop()` : stop callback and can broadcast.  
 <br/>
 
 * **Example**
