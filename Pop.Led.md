@@ -18,13 +18,13 @@ Led
 &nbsp;&nbsp;&nbsp;&nbsp;`on(led_id)` : Turn on led.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`led_id` : led number to turn on. range 0 ~ 7.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`led_id` : Led number to turn on. range 0 ~ 7.    
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`off(led_id)` : Turn off led.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`led_id` : led number to turn on. range 0 ~ 7.    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`led_id` : Led number to turn on. range 0 ~ 7.    
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`allOn(led_id)` : Turn on all led.  
