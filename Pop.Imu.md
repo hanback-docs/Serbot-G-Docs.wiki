@@ -15,7 +15,7 @@ Imu
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`calibration()` : return imu sensor calibration result as (mag, accel, gyro), sys. range 0 ~ 3. 0 means no calibration. 3 means finish calibration.  
+&nbsp;&nbsp;&nbsp;&nbsp;`calibration()` : return imu sensor calibration result as (mag, accel, gyro, sys). range 0 ~ 3. 0 means no calibration. 3 means finish calibration.  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`accel()` : return imu sensor accel value as (x, y, z)   
