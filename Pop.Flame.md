@@ -1,7 +1,7 @@
 Flame  
 
 ------------------
-## Class Eco
+## Class Flame
 
 
 * **Initialization**
