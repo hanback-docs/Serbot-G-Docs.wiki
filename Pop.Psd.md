@@ -15,7 +15,7 @@ Psd
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Psd value as PSD_front, PSD_right, PSD_left. unit is 'cm'. 
+&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Psd value as 'PSD_front, PSD_right, PSD_left'. unit is 'cm'. 
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
