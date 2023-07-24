@@ -32,6 +32,8 @@ Cds
 * **Example**
 ~~~python
 from pop.Cds import Cds
+cds = Cds()
+print(cds.read())
 
 ~~~
 
