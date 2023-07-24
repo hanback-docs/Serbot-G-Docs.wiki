@@ -1,4 +1,4 @@
-Flame  
+Classes that can obtain Flame Sensor(Optional) information of AIoT SerBot G
 
 ------------------
 ## Class Flame
