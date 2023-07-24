@@ -33,5 +33,7 @@ Radar
 ~~~python
 from pop.Radar import Radar  
 
+radar = Radar()
+print(radar.read())
 ~~~
 
