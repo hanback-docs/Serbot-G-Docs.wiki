@@ -211,24 +211,18 @@ with AudioRecord("my_record.wav") as record:
 <br/>
 
 * **Methods**
-   
-&nbsp;&nbsp;&nbsp;&nbsp;`close()` : Clear audio resources explicitly.  
-<br/>
-
+&nbsp;&nbsp;&nbsp;&nbsp;`close()` : Clear audio resources explicitly.  <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`setTempo(tempo)` : Set the tempo of melody.  
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`tempo` : Value of tempo.  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`rest(duration)` : Intervals of silence.  
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`duration` : Duration of silence. (4, 2, 1, 1/2, 1/4, ...)   
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`play(octave, pitch, duration)` : Play the melody.  
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`octave` : Octave of melody. (1 ~ 8)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pitch` : Pitch of melody. ("DO", "DO#", "RE", "RE#", "MI", "FA", "SOL", "SOL#", "RA", "RA#", "SI")  
@@ -261,12 +255,8 @@ with Tone() as tone:
 <br/>
 
 * **Methods**
-   
-&nbsp;&nbsp;&nbsp;&nbsp;`stop()` : Stop measurement and clear audio resources explicitly.  
-<br/>
-
+&nbsp;&nbsp;&nbsp;&nbsp;`stop()` : Stop measurement and clear audio resources explicitly. <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`setCallback(func, *args)` : Set user callback method and start measurement.  
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` : User callback method.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`*args` : Argument to be conveyed to user callback method. (skippable)  
