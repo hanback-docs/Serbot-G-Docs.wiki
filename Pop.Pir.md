@@ -33,5 +33,7 @@ Pir
 ~~~python
 from pop.Pir import Pir  
 
+pir = Pir()
+print(pir.read())
 ~~~
 
