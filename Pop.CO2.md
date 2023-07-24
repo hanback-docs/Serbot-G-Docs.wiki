@@ -32,6 +32,8 @@ CO2
 * **Example**
 ~~~python
 from pop.CO2 import CO2
+co2 = CO2()
+print(co2.read())
 
 ~~~
 
