@@ -211,6 +211,7 @@ with AudioRecord("my_record.wav") as record:
 <br/>
 
 * **Methods**
+
 &nbsp;&nbsp;&nbsp;&nbsp;`close()` : Clear audio resources explicitly.  <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`setTempo(tempo)` : Set the tempo of melody.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
@@ -255,6 +256,7 @@ with Tone() as tone:
 <br/>
 
 * **Methods**
+
 &nbsp;&nbsp;&nbsp;&nbsp;`stop()` : Stop measurement and clear audio resources explicitly. <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`setCallback(func, *args)` : Set user callback method and start measurement.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
