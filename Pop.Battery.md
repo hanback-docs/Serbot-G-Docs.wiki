@@ -1,4 +1,4 @@
-Battery  
+Classes that can obtain battery information of AIoT SerBot G
 
 ------------------
 ## Class Battery
