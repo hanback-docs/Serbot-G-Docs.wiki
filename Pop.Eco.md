@@ -15,7 +15,7 @@ Classes that can obtain Eco Sensor(Optional) information of AIoT SerBot G
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Eco sensor value. temp,pressure,humi,gas,light  
+&nbsp;&nbsp;&nbsp;&nbsp;`read()` : return Eco sensor value. temperature,pressure,humidity,gas,light  
 <br/>
 
 &nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
