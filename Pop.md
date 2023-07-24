@@ -143,7 +143,8 @@ with AudioPlay("/usr/share/sounds/alsa/Side_Left.wav", False, True) as play:
    
 &nbsp;&nbsp;&nbsp;&nbsp;`isPlay()` : Return playing status. True means playing now, False means stopped.  
 &nbsp;&nbsp;&nbsp;&nbsp;`run(pos=0)` : Start playing the file.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pos` : Index of WAV file in playing list. Default is 0.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pos` : Index of WAV file in playing list. Default is 0.  
 <br/>
 
 * **Example**
