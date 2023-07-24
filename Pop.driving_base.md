@@ -15,9 +15,6 @@ Pop.driving_base
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`transfer()` :   
-<br/>
-
 &nbsp;&nbsp;&nbsp;&nbsp;`move(angle, speed=None)` :   
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
