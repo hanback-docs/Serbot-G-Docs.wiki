@@ -1,4 +1,4 @@
-Pop.driving   
+Class that moves by driving the motor of SerBot G
 
 ------------------
 ## Class DrivingBase
@@ -15,48 +15,39 @@ Pop.driving
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`forward(speed=None)` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`forward(speed=None)` : Method to move SerBot G forward  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` :   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : moving speed, 0 ~ 100  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`backward(speed=None)` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`backward(speed=None)` : Method to move SerBot G backward  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` :   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : moving speed, 0 ~ 100  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`spin(speed=None)` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`spin(speed=None)` : Method to rotate in place  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` :   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : movingspeed, 0 ~ 100  
 <br/>
 
 * **Variables**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`steering` :   
-<br/>
-
-&nbsp;&nbsp;&nbsp;&nbsp;`pid` :   
-<br/>
-
-* **Functions**
-
-&nbsp;&nbsp;&nbsp;&nbsp;`steering(r)` :   
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`r` :   
-<br/>
-
-&nbsp;&nbsp;&nbsp;&nbsp;`pid(on)` :   
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`on` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`steering` : Steering left or right in forward or reverse situations, -1.0 ~ 1.0   
 <br/>
 
 * **Example**
 ~~~python
 from pop.driving import Driving
+import time 
+
+drv = Driving()
+drv.forward(10)
+time.sleep(2)
+drv.backward(40)
+time.sleep(2)
+drv.stop()
 
 ~~~
