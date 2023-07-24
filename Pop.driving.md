@@ -30,7 +30,7 @@ Class that moves by driving the motor of SerBot G
 &nbsp;&nbsp;&nbsp;&nbsp;`spin(speed=None)` : Method to rotate in place  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : movingspeed, 0 ~ 100  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`speed` : moving speed, 0 ~ 100  
 <br/>
 
 * **Variables**
