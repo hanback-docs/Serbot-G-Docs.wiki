@@ -40,5 +40,6 @@ Pop.CAN is easy and fast educational Library for CAN Protocol. It supports can c
 * **Example**
 ~~~python
 from pop.CAN import Can
-
+can = CAN()
+can.write(0x0F0,[0x00])
 ~~~
