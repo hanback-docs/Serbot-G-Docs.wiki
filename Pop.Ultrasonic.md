@@ -33,5 +33,7 @@ Ultrasonic
 ~~~python
 from pop.Ultrasonic import Ultrasonic  
 
+ultra = Ultrasonic()
+print(ultra.read())
 ~~~
 
