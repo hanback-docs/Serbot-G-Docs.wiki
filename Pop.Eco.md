@@ -32,6 +32,8 @@ Eco
 * **Example**
 ~~~python
 from pop.Eco import Eco
+eco = Eco()
+print(eco.read())
 
 ~~~
 
