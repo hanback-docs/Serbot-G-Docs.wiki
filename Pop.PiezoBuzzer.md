@@ -28,5 +28,8 @@ PiezoBuzzer
 ~~~python
 from pop.PiezoBuzzer import PiezoBuzzer  
 
+piezo = PiezoBuzzer()
+
+piezo.tone(4,4,1)
 ~~~
 
