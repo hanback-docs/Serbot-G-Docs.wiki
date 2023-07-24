@@ -32,6 +32,8 @@ IRThermopile
 * **Example**
 ~~~python
 from pop.IRThermopile import IRThermopile
+ir = IRThermopile()
+print(ir.read())
 
 ~~~
 
