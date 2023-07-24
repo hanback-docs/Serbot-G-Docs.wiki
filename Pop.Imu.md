@@ -1,4 +1,4 @@
-Imu  
+Classes that can obtain IMU Sensor information of AIoT SerBot G
 
 ------------------
 ## Class Imu
