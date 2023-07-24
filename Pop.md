@@ -1,4 +1,34 @@
 -----------
+## Class Camera
+> Camera class
+
+* **Initialization**
+
+&nbsp;&nbsp;&nbsp;&nbsp;`Camera(width=224, height=224, cap_mode=0)` : Camera object
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` : camera width. default 224  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` : camera height. default 224  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cap_mode` : default 0  
+<br/>
+
+* **Variables**
+   
+&nbsp;&nbsp;&nbsp;&nbsp;`value` : Return real-time camera image    
+<br/>
+
+* **Methods**
+   
+&nbsp;&nbsp;&nbsp;&nbsp;`show()` : display camera image  
+<br/>
+
+* **Example**
+~~~python
+from pop import Camera
+
+~~~
+
+-----------
 ## Class IPyCamera
 > Camera class used in Jupyter-Lab
 
@@ -31,38 +61,6 @@
 from pop import IPyCamera
 cam = IPyCamera(300,300)
 cam.show()
-~~~
-
-
------------
-## Class Camera
-> Camera
-
-* **Initialization**
-
-&nbsp;&nbsp;&nbsp;&nbsp;`Camera(width=224, height=224, cap_mode=0)` : Camera object
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`width` : camera width. default 224  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`height` : camera height. default 224  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cap_mode` : default 0  
-<br/>
-
-* **Variables**
-   
-&nbsp;&nbsp;&nbsp;&nbsp;`value` :   
-&nbsp;&nbsp;&nbsp;&nbsp;`loop` :   
-<br/>
-
-* **Methods**
-   
-&nbsp;&nbsp;&nbsp;&nbsp;`show()` : display camera image  
-<br/>
-
-* **Example**
-~~~python
-from pop import Camera
-
 ~~~
 
 -----------
