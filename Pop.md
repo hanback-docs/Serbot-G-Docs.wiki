@@ -1,6 +1,6 @@
 -----------
 ## Class IPyCamera
-> IPyCamera
+> Camera class used in Jupyter-Lab
 
 * **Initialization**
 
@@ -16,21 +16,21 @@
 
 * **Variables**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`value` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`value` : Return real-time camera image  
 <br/>
 
 * **Methods**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`load()` :   
 &nbsp;&nbsp;&nbsp;&nbsp;`show()` : display camera image  
 &nbsp;&nbsp;&nbsp;&nbsp;`stop()` : stop display camera image  
-&nbsp;&nbsp;&nbsp;&nbsp;`destroy()` :   
 <br/>
 
 * **Example**
 ~~~python
+# in Jupyter-lab
 from pop import IPyCamera
-
+cam = IPyCamera(300,300)
+cam.show()
 ~~~
 
 
