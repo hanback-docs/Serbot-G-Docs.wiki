@@ -50,6 +50,8 @@ Imu
 * **Example**
 ~~~python
 from pop.Imu import Imu
+imu = Imu()
+print(imu.accel(),imu.gyro(),imu.magnetic())
 
 ~~~
 
