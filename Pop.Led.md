@@ -37,6 +37,14 @@ Led
 * **Example**
 ~~~python
 from pop.Led import Led
+import time 
+led = Led()
+for i in range(8):
+    led.on(i)
+    time.sleep(1)
+for i in range(8):
+    led.off(i)
+    time.sleep(1)
 
 ~~~
 
