@@ -1,4 +1,4 @@
-Dust  
+Classes that can obtain Dust(Optional) information of AIoT SerBot G
 
 ------------------
 ## Class Dust
