@@ -1,4 +1,4 @@
-Cds  
+Classes that can obtain Cds information of AIoT SerBot G
 
 ------------------
 ## Class Cds
