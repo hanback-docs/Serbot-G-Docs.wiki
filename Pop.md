@@ -74,7 +74,7 @@ cam.show()
 &nbsp;&nbsp;&nbsp;&nbsp;`Audio(blocking=True, cont=False)` : Audio object
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`blocking` : If True, working in blocking mode. Else non-blocking mode.<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`blocking` : If True, working in blocking mode. Else non-blocking mode. Default is False.<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cont` : If True, repeat playing file. Else play one time. This is working in only non-blocking mode. Default is False.
 <br/>
 
@@ -100,7 +100,7 @@ from pop import Audio
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`file` : Name of WAV file to play.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`blocking` : If True, working in blocking mode. Else non-blocking mode. Default is True.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`blocking` : If True, working in blocking mode. Else non-blocking mode. Default is True.<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`cont` : If True, repeat playing file. Else play one time. This is working in only non-blocking mode. Default is False.
 <br/>
 
