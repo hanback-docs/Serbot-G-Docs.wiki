@@ -32,6 +32,8 @@ Dust
 * **Example**
 ~~~python
 from pop.Dust import Dust
+dust = Dust()
+print(dust.read())
 
 ~~~
 
