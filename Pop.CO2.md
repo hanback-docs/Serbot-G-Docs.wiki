@@ -1,4 +1,4 @@
-CO2  
+Classes that can obtain CO2(Optional) information of AIoT SerBot G
 
 ------------------
 ## Class CO2
