@@ -1,4 +1,4 @@
-Cds  
+Switch  
 
 ------------------
 ## Class Switch
@@ -33,5 +33,7 @@ Cds
 ~~~python
 from pop.Switch import Switch  
 
+sw = Switch()
+print(sw.read())
 ~~~
 
