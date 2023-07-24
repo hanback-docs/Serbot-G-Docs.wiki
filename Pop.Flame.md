@@ -32,6 +32,8 @@ Flame
 * **Example**
 ~~~python
 from pop.Flame import Flame
+flame = Flame()
+print(flame.read())
 
 ~~~
 
