@@ -33,5 +33,7 @@ Psd
 ~~~python
 from pop.Psd import Psd  
 
+psd = Psd()
+print(psd.read())
 ~~~
 
