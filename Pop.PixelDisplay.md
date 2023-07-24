@@ -37,6 +37,16 @@ PixelDisplay
 * **Example**
 ~~~python
 from pop.PixelDisplay import PixelDisplay  
+import time
 
+pixel = PixelDisplay()
+
+pixel.fill([255,0,0])
+time.sleep(1)
+pixel.fill([0,255,0])
+time.sleep(1)
+pixel.fill([0,0,255])
+time.sleep(1)
+pixel.clear()
 ~~~
 
