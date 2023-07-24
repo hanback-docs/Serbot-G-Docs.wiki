@@ -18,7 +18,7 @@ Battery
 &nbsp;&nbsp;&nbsp;&nbsp;`read()` : return battery volt, NTC  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback  
+&nbsp;&nbsp;&nbsp;&nbsp;`callback(func,repeat=1,param=None)` : set callback function 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`func` : Function to use when calling Callback.  
@@ -26,12 +26,14 @@ Battery
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`param` : Parameters passed to the Callback function , Default None.  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`stop()` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`stop()` : unset callback  
 <br/>
 
 * **Example**
 ~~~python
 from pop.Battery import Battery
+bat = Battery()
+print(bat.read())
 
 ~~~
 
