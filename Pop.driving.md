@@ -6,7 +6,7 @@ Class that moves by driving the motor of SerBot G
 
 * **Initialization**
 
-&nbsp;&nbsp;&nbsp;&nbsp;`DrivingBase(dev='can0',bitrate=500000)` :   
+&nbsp;&nbsp;&nbsp;&nbsp;`Driving(dev='can0',bitrate=500000)` :   
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Params**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`dev` : Can device. Default 'can0'.  
