@@ -27,10 +27,10 @@ Led
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`led_id` : Led number to turn on. range 0 ~ 7.    
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`allOn(led_id)` : Turn on all led.  
+&nbsp;&nbsp;&nbsp;&nbsp;`allOn()` : Turn on all led.  
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;`allOff(led_id)` : Turn off all led.  
+&nbsp;&nbsp;&nbsp;&nbsp;`allOff()` : Turn off all led.  
 <br/>
 
 
